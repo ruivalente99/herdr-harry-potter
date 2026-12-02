@@ -5,5 +5,10 @@ export const TABS_CONFIG = {
   "toggleCommand": "toggle-spell-run",
   "panelChildId": "spell-run",
   "panelLabel": "Spell Run",
-  "panelIcon": "mods/hogwarts-tabs/spell-run.svg"
+  "panelIcon": "mods/hogwarts-tabs/spell-run.svg",
+  "doomToggleKey": "hogwarts.doom-scroll",
+  "doomToggleCommand": "toggle-doom-scroll",
+  "doomPanelChildId": "doom-scroll",
+  "doomPanelLabel": "Doom Scroll",
+  "doomPanelIcon": "mods/doom-scroll/icon.svg"
 };

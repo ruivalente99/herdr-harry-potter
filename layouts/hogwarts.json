@@ -156,6 +156,19 @@
                           "override": "mods/hogwarts-tabs/bomb-run-override.json"
                         }
                       }
+                    },
+                    {
+                      "id": "doom-scroll",
+                      "title": "Doom Scroll",
+                      "type": "block",
+                      "content": {
+                        "mod": "doom-scroll",
+                        "props": {
+                          "panel": "panel",
+                          "stack": "panel-body",
+                          "child": "doom-scroll"
+                        }
+                      }
                     }
                   ],
                   "active": "files"

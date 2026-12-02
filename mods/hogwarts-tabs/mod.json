@@ -6,6 +6,11 @@
       "title": "Harry Potter: Toggle Spell Run",
       "command": "hogwarts-tabs.toggle-spell-run",
       "words": "spell run game disable enable hide show top bar button"
+    },
+    {
+      "title": "Harry Potter: Toggle Doom Scroll",
+      "command": "hogwarts-tabs.toggle-doom-scroll",
+      "words": "doom scroll tiktok reels shorts disable enable hide show top bar button"
     }
   ],
   "cloned_from": {
